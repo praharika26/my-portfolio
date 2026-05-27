@@ -43,7 +43,7 @@ export default function Home() {
                 <img
                   alt="Harika Portrait"
                   className="w-full h-full object-cover object-top"
-                  src="/hero.jpeg"
+                  src="/hero2.jpeg"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-background-dark/80 via-transparent to-transparent"></div>
               </div>
@@ -234,6 +234,12 @@ export default function Home() {
                   </span>
                   <span className="px-4 py-2 bg-background-dark border border-primary/20 rounded-lg text-sm">
                     Video Editing
+                  </span>
+                  <span className="px-4 py-2 bg-background-dark border border-primary/20 rounded-lg text-sm">
+                    Canva
+                  </span>
+                  <span className="px-4 py-2 bg-background-dark border border-primary/20 rounded-lg text-sm">
+                    Figma
                   </span>
                   <span className="px-4 py-2 bg-background-dark border border-primary/20 rounded-lg text-sm">
                     3D Modeling
