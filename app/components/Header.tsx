@@ -19,7 +19,7 @@ const Header = () => {
                             ></path>
                         </svg>
                     </div>
-                    <h2 className="text-xl font-bold tracking-tight">Harika</h2>
+                    <h2 className="text-xl font-bold tracking-tight">praharika.portfolio</h2>
                 </a>
                 <nav className="hidden md:flex items-center gap-10">
                     <a

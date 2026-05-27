@@ -13,8 +13,8 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Harika | Creative Technologist",
-  description: "Portfolio of Harika, a Creative Technologist blending visuals and technology.",
+  title: "praharika.portfolio | Creative Technologist",
+  description: "Portfolio of praharika.portfolio, a Creative Technologist blending visuals and technology.",
 };
 
 export default function RootLayout({

@@ -14,7 +14,7 @@ const PortfolioHeader = () => {
                         </span>
                     </div>
                     <h1 className="text-xl font-bold tracking-tight text-slate-900 dark:text-slate-100">
-                        Harika
+                        praharika.portfolio
                     </h1>
                 </div>
                 <nav className="hidden md:flex items-center gap-10">

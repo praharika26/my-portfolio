@@ -19,7 +19,7 @@ const Footer = () => {
                             ></path>
                         </svg>
                     </div>
-                    <span className="font-bold text-lg">Harika</span>
+                    <span className="font-bold text-lg">praharika.portfolio</span>
                 </a>
                 <div className="flex items-center gap-8">
                     <a
@@ -56,7 +56,7 @@ const Footer = () => {
                     </a>
                 </div>
                 <div className="text-slate-500 text-sm">
-                    © 2024 Harika Portfolio. All rights reserved.
+                    © 2024 praharika.portfolio. All rights reserved.
                 </div>
             </div>
         </footer>

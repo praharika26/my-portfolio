@@ -10,7 +10,7 @@ export default function HireMe() {
                         <div className="text-primary transition-transform group-hover:scale-110">
                             <span className="material-symbols-outlined text-3xl">filter_vintage</span>
                         </div>
-                        <h1 className="text-xl font-bold tracking-tight">Harika</h1>
+                        <h1 className="text-xl font-bold tracking-tight">praharika.portfolio</h1>
                     </a>
 
 
@@ -124,7 +124,7 @@ export default function HireMe() {
             {/* Footer */}
             <footer className="mt-auto border-t border-slate-200 dark:border-border-dark py-10 px-6 md:px-12">
                 <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
-                    <div className="text-slate-500 text-sm">© 2024 Harika Design. All rights reserved.</div>
+                    <div className="text-slate-500 text-sm">© 2024 praharika.portfolio. All rights reserved.</div>
                     <div className="flex items-center gap-6">
                         <a className="text-slate-500 hover:text-primary transition-colors" href="https://github.com/praharika26" title="GitHub" target="_blank" rel="noopener noreferrer">
                             <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">

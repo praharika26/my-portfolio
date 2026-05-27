@@ -13,7 +13,7 @@ const PortfolioFooter = () => {
                             diamond
                         </span>
                         <span className="font-bold text-lg text-slate-900 dark:text-slate-100">
-                            Harika
+                            praharika.portfolio
                         </span>
                     </div>
                     <p className="text-sm text-slate-500 max-w-xs">
@@ -54,7 +54,7 @@ const PortfolioFooter = () => {
                         </a>
                     </div>
                     <p className="text-xs text-slate-500">
-                        © 2024 Harika Creative. All rights reserved.
+                        © 2024 praharika.portfolio. All rights reserved.
                     </p>
                 </div>
             </div>

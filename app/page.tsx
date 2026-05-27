@@ -41,7 +41,7 @@ export default function Home() {
             <div className="order-1 md:order-2">
               <div className="relative aspect-square md:aspect-[4/5] rounded-2xl overflow-hidden border border-primary/20 shadow-2xl">
                 <img
-                  alt="Harika Portrait"
+                  alt="praharika.portfolio Portrait"
                   className="w-full h-full object-cover object-top"
                   src="/hero2.jpeg"
                 />
